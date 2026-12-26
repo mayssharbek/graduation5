@@ -1,0 +1,84 @@
+.sidebar {
+  width: 210px;
+  min-width: 210px;
+  min-height: 100vh;
+  height: auto;
+  align-self: stretch;
+  flex-shrink: 0;
+  background: #17603e;
+  color: #ffffff;
+  padding: 25px 12px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0;
+}
+
+.sidebar-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 0 8px;
+  margin-bottom: 34px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.sidebar-brand svg {
+  display: none;
+}
+
+.sidebar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px; /* الفراغ بين كل خيار والتاني - عدّليه مثلاً لـ 18px أو 28px حسب ذوقك */
+}
+
+.sidebar-nav li {
+  width: 100%;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  min-height: 43px;
+  padding: 0 10px;
+  box-sizing: border-box;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  border-radius: 9px;
+  transition: background 0.2s ease;
+}
+
+.sidebar-item:hover {
+  background: rgba(255, 255, 255, 0.10);
+}
+
+.sidebar-item.active {
+  background: rgba(255, 255, 255, 0.16);
+  font-weight: 700;
+}
+
+.sidebar-item svg {
+  flex-shrink: 0;
+}
+.sidebar-item:hover {
+  background: rgba(255, 255, 255, 0.14);
+  transform: translateX(3px); /* إزاحة خفيفة جداً تعطي إحساس بالتفاعل */
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.sidebar-item.active {
+  background: rgba(255, 255, 255, 0.22);
+  font-weight: 700;
+  box-shadow: inset 3px 0 0 #ffffff; /* خط أبيض رفيع على الطرف لتمييز الصفحة الحالية */
+}
