@@ -1,0 +1,1154 @@
+
+/* =====================================
+   WAREHOUSES PAGE
+===================================== */
+
+.warehouses-page {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  min-height: 100vh;
+  padding: 0 28px 40px;
+  background: #f7f8f7;
+  color: #263b32;
+  box-sizing: border-box;
+}
+
+/* =====================================
+   TOP GREEN BAR
+===================================== */
+
+.warehouses-topbar {
+  width: calc(100% + 56px);
+  height: 45px;
+  margin: 0 -28px 30px;
+  padding: 0 25px;
+  background: #17603e;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  box-sizing: border-box;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.topbar-icon {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.topbar-icon:hover {
+  opacity: 0.75;
+}
+
+.user-icon {
+  border-left: 1px solid #ffffff55;
+  padding-left: 13px;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.warehouses-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.warehouses-header h1 {
+  margin: 0 0 7px;
+  color: #263b32;
+  font-size: clamp(28px, 2vw, 36px);
+  font-weight: 700;
+}
+
+.warehouses-header p {
+  margin: 0;
+  color: #718078;
+  font-size: clamp(13px, 1vw, 16px);
+}
+
+.add-warehouse-btn {
+  min-height: 45px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: none;
+  border-radius: 7px;
+  background: #17603e;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s ease;
+}
+
+.add-warehouse-btn:hover {
+  background: #104b30;
+}
+
+.add-warehouse-btn svg {
+  width: 19px;
+  height: 19px;
+  stroke-width: 2.2;
+}
+
+/* =====================================
+   STATISTICS CARDS
+===================================== */
+
+.warehouses-stats-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.warehouse-stat-card {
+  min-width: 0;
+  min-height: 95px;
+  padding: 14px 18px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  box-sizing: border-box;
+  transition: transform 0.2s ease;
+}
+
+.warehouse-stat-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Card Colors */
+
+.stat-purple {
+  background: #b99be9;
+}
+
+.stat-yellow {
+  background: #d5d96c;
+}
+
+.stat-pink {
+  background: #df8ca8;
+}
+
+.stat-green {
+  background: #65c49b;
+}
+
+/* Icons */
+
+.stat-card-icon {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: #ffffff38;
+  color: #ffffff;
+}
+
+.stat-card-icon svg {
+  width: 27px;
+  height: 27px;
+  stroke-width: 2.2;
+}
+
+/* Numbers and Labels */
+
+.stat-card-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #ffffff;
+}
+
+.stat-card-value {
+  font-size: clamp(19px, 1.5vw, 25px);
+  line-height: 1.2;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.stat-card-label {
+  margin-top: 5px;
+  font-size: clamp(11px, 0.9vw, 14px);
+  line-height: 1.3;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* =====================================
+   SEARCH AND FILTERS
+===================================== */
+
+.warehouses-filters {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.warehouse-search {
+  height: 46px;
+  flex: 1;
+  min-width: 150px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 15px;
+  border: 1px solid #cbd4ce;
+  border-radius: 7px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: #718078;
+  stroke-width: 2;
+}
+
+.warehouse-search input {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #263b32;
+  font-size: 14px;
+}
+
+.warehouse-search input::placeholder {
+  color: #929d96;
+}
+
+.filter-select-wrapper {
+  height: 46px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 1px solid #cbd4ce;
+  border-radius: 7px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.location-filter,
+.status-filter {
+  width: 165px;
+  flex-shrink: 0;
+}
+
+.filter-select-wrapper select {
+  width: 100%;
+  height: 100%;
+  padding: 0 25px 0 34px;
+  border: none;
+  outline: none;
+  border-radius: 7px;
+  appearance: none;
+  background: transparent;
+  color: #526158;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.filter-select-wrapper::after {
+  content: "⌄";
+  position: absolute;
+  right: 10px;
+  top: 11px;
+  color: #718078;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+.filter-location-icon {
+  position: absolute;
+  left: 10px;
+  width: 17px;
+  height: 17px;
+  color: #17603e;
+  stroke-width: 2;
+  pointer-events: none;
+}
+
+.status-dot {
+  position: absolute;
+  left: 10px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #76bea0;
+  pointer-events: none;
+}
+
+/* =====================================
+   TABLE
+===================================== */
+
+.warehouses-table-container {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  border-radius: 9px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px #263b3208;
+}
+
+.warehouses-table {
+  width: 100%;
+  min-width: 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: left;
+}
+
+.warehouses-table thead {
+  background: #17603e;
+  color: #ffffff;
+}
+
+.warehouses-table th {
+  height: 52px;
+  padding: 12px 9px;
+  border-right: 1px solid #ffffff22;
+  font-size: clamp(11px, 0.9vw, 14px);
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.warehouses-table th:first-child {
+  border-radius: 8px 0 0 0;
+}
+
+.warehouses-table th:last-child {
+  border-radius: 0 8px 0 0;
+  border-right: none;
+}
+
+/* Column widths */
+
+.warehouses-table th:nth-child(1),
+.warehouses-table td:nth-child(1) {
+  width: 21%;
+}
+
+.warehouses-table th:nth-child(2),
+.warehouses-table td:nth-child(2) {
+  width: 15%;
+}
+
+.warehouses-table th:nth-child(3),
+.warehouses-table td:nth-child(3) {
+  width: 12%;
+}
+
+.warehouses-table th:nth-child(4),
+.warehouses-table td:nth-child(4) {
+  width: 12%;
+}
+
+.warehouses-table th:nth-child(5),
+.warehouses-table td:nth-child(5) {
+  width: 15%;
+}
+
+.warehouses-table th:nth-child(6),
+.warehouses-table td:nth-child(6) {
+  width: 11%;
+}
+
+.warehouses-table th:nth-child(7),
+.warehouses-table td:nth-child(7) {
+  width: 14%;
+}
+
+.warehouses-table td {
+  height: 85px;
+  padding: 10px 9px;
+  border: 1px solid #dce3de;
+  color: #526158;
+  font-size: clamp(11px, 0.85vw, 14px);
+  white-space: nowrap;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.warehouses-table tbody tr:hover {
+  background: #f8fbf9;
+}
+
+/* Warehouse image + ID */
+
+.warehouse-id-cell {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 9px;
+  min-width: 0;
+}
+
+.warehouse-image {
+  display: block;
+  width: clamp(55px, 5vw, 80px);
+  height: clamp(40px, 4vw, 55px);
+  flex-shrink: 0;
+  object-fit: contain;
+  object-position: center;
+}
+
+.warehouse-id {
+  color: #526158;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.warehouse-name {
+  color: #34483d !important;
+  font-weight: 600;
+}
+
+/* =====================================
+   CAPACITY
+===================================== */
+
+.capacity-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.capacity-percent {
+  color: #d96b82;
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 30px;
+}
+
+.capacity-progress {
+  width: clamp(40px, 4vw, 65px);
+  height: 12px;
+  flex-shrink: 0;
+  background: #e8ece9;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.capacity-progress-fill {
+  height: 100%;
+  background: #176b4b;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* =====================================
+   STATUS
+===================================== */
+
+.warehouse-status {
+  min-width: 65px;
+  min-height: 27px;
+  padding: 5px 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+.status-active {
+  background: #e2f1e9;
+  border-color: #b8d9c5;
+  color: #286442;
+}
+
+.status-inactive {
+  background: #f8dce4;
+  border-color: #edb9c8;
+  color: #a83c5a;
+}
+
+.status-maintenance {
+  background: #fff0ce;
+  border-color: #eedba8;
+  color: #8d6818;
+}
+
+/* =====================================
+   ACTION BUTTONS
+===================================== */
+
+.warehouse-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.view-warehouse-btn,
+.edit-warehouse-btn {
+  min-width: 52px;
+  height: 31px;
+  padding: 0 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: none;
+  border-radius: 5px;
+  background: #17603e;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.view-warehouse-btn:hover,
+.edit-warehouse-btn:hover {
+  background: #104b30;
+}
+
+.view-warehouse-btn svg,
+.edit-warehouse-btn svg {
+  width: 14px;
+  height: 14px;
+  stroke-width: 2;
+}
+
+.delete-warehouse-icon {
+  width: 27px;
+  height: 29px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-radius: 5px;
+  background: transparent;
+  color: #526158;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.delete-warehouse-icon svg {
+  width: 17px;
+  height: 17px;
+  stroke-width: 1.9;
+}
+
+.delete-warehouse-icon:hover {
+  background: #fbe9ed;
+  color: #c03950;
+}
+
+/* =====================================
+   EMPTY STATE
+===================================== */
+
+.no-warehouses {
+  height: 80px !important;
+  text-align: center;
+  color: #8a968e !important;
+  font-size: 13px !important;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 1100px) {
+  .warehouses-page {
+    padding: 0 20px 30px;
+  }
+
+  .warehouses-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .warehouses-table {
+    min-width: 850px;
+    table-layout: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .warehouses-page {
+    padding: 0 15px 25px;
+  }
+
+  .warehouses-topbar {
+    width: calc(100% + 30px);
+    margin-left: -15px;
+    margin-right: -15px;
+  }
+
+  .warehouses-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .warehouses-header h1 {
+    font-size: 25px;
+  }
+
+  .warehouses-filters {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .warehouse-search,
+  .filter-select-wrapper {
+    width: 100%;
+  }
+
+  .warehouses-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .warehouse-stat-card {
+    min-height: 75px;
+  }
+}
+
+/* =====================================
+   EXTRA LARGE WAREHOUSES LAYOUT
+===================================== */
+
+.warehouses-page {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  flex: 1;
+  align-self: stretch;
+  min-height: 100vh;
+  padding: 0 28px 45px;
+  box-sizing: border-box;
+}
+
+/* Top bar */
+.warehouses-topbar {
+  width: calc(100% + 56px);
+  height: 48px;
+  margin: 0 -28px 32px;
+  padding: 0 28px;
+}
+
+/* Header */
+.warehouses-header {
+  margin-bottom: 30px;
+}
+
+.warehouses-header h1 {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.warehouses-header p {
+  font-size: 16px;
+}
+
+.add-warehouse-btn {
+  min-height: 48px;
+  padding: 0 23px;
+  font-size: 15px;
+  border-radius: 8px;
+}
+
+/* Statistics cards */
+.warehouses-stats-grid {
+  width: 100%;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.warehouse-stat-card {
+  min-height: 115px;
+  padding: 18px 22px;
+  gap: 18px;
+  border-radius: 10px;
+}
+
+.stat-card-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 9px;
+}
+
+.stat-card-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.stat-card-value {
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+.stat-card-label {
+  font-size: 15px;
+  margin-top: 6px;
+}
+
+/* Search and filters */
+.warehouses-filters {
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.warehouse-search,
+.filter-select-wrapper {
+  height: 50px;
+  border-radius: 8px;
+}
+
+.warehouse-search {
+  padding: 0 17px;
+  gap: 12px;
+}
+
+.warehouse-search input {
+  font-size: 15px;
+}
+
+.search-icon {
+  width: 22px;
+  height: 22px;
+}
+
+.location-filter,
+.status-filter {
+  width: 180px;
+}
+
+.filter-select-wrapper select {
+  font-size: 14px;
+}
+
+/* Table */
+.warehouses-table-container {
+  width: 100%;
+  max-width: none;
+  overflow-x: auto;
+  border-radius: 10px;
+}
+
+.warehouses-table {
+  width: 100%;
+  min-width: 1000px;
+  table-layout: fixed;
+}
+
+.warehouses-table th {
+  height: 58px;
+  padding: 14px 16px;
+  font-size: 15px;
+}
+
+.warehouses-table td {
+  height: 100px;
+  padding: 14px 16px;
+  font-size: 14px;
+}
+
+/* Column widths */
+.warehouses-table th:nth-child(1) { width: 21%; }
+.warehouses-table th:nth-child(2) { width: 15%; }
+.warehouses-table th:nth-child(3) { width: 12%; }
+.warehouses-table th:nth-child(4) { width: 12%; }
+.warehouses-table th:nth-child(5) { width: 16%; }
+.warehouses-table th:nth-child(6) { width: 11%; }
+.warehouses-table th:nth-child(7) { width: 13%; }
+
+/* Warehouse image and ID */
+.warehouse-id-cell {
+  gap: 14px;
+  min-width: 0;
+}
+
+.warehouse-image {
+  width: 100px;
+  height: 68px;
+}
+
+.warehouse-id {
+  font-size: 13px;
+}
+
+/* Capacity */
+.capacity-cell {
+  gap: 14px;
+  min-width: 0;
+  justify-content: center;
+}
+
+.capacity-percent {
+  min-width: 38px;
+  font-size: 15px;
+}
+
+.capacity-progress {
+  width: 85px;
+  height: 13px;
+}
+
+/* Status */
+.warehouse-status {
+  min-width: 82px;
+  min-height: 31px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+/* Actions */
+.warehouse-actions {
+  gap: 10px;
+}
+
+.view-warehouse-btn,
+.edit-warehouse-btn {
+  min-width: 72px;
+  height: 35px;
+  padding: 0 11px;
+  font-size: 13px;
+}
+
+.view-warehouse-btn svg,
+.edit-warehouse-btn svg {
+  width: 17px;
+  height: 17px;
+}
+
+.delete-warehouse-icon {
+  width: 35px;
+  height: 35px;
+}
+
+.delete-warehouse-icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .warehouses-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .warehouses-page {
+    padding: 0 15px 25px;
+  }
+
+  .warehouses-topbar {
+    width: calc(100% + 30px);
+    margin-left: -15px;
+    margin-right: -15px;
+  }
+
+  .warehouses-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .warehouses-filters {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .warehouse-search,
+  .filter-select-wrapper {
+    width: 100%;
+  }
+
+  .warehouses-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Warehouse Image - Larger Size */
+
+.warehouses-table td {
+  height: 115px;
+}
+
+.warehouse-id-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.warehouse-image {
+  display: block;
+  width: 145px;
+  height: 85px;
+  flex-shrink: 0;
+  object-fit: contain;
+  object-position: center;
+}
+
+.warehouse-id {
+  font-size: 14px;
+  font-weight: 700;
+}
+/* =====================================
+   BIGGER TABLE TEXT
+===================================== */
+
+.warehouses-table th {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.warehouses-table td {
+  font-size: 16px;
+}
+
+.warehouse-id {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.warehouse-name {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.capacity-percent {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.warehouse-status {
+  font-size: 14px;
+  min-width: 90px;
+  min-height: 34px;
+}
+
+.view-warehouse-btn,
+.edit-warehouse-btn {
+  font-size: 14px;
+  min-width: 75px;
+  height: 36px;
+}
+.search-icon {
+  color: #17603e;
+  width: 22px;
+  height: 22px;
+  stroke-width: 2.5;
+}
+/* Bigger Warehouse Images */
+
+.warehouses-table td {
+  height: 135px;
+}
+
+.warehouse-id-cell {
+  gap: 14px;
+}
+
+.warehouse-image {
+  width: 185px;
+  height: 110px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.warehouse-id {
+  font-size: 15px;
+  font-weight: 700;
+}
+/* Search Focus - Dark Green Border */
+
+.warehouse-search {
+  border: 1px solid #cbd4ce;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.warehouse-search:focus-within {
+  border-color: #17603e;
+  box-shadow: 0 0 0 2px #17603e20;
+}
+
+.warehouse-search input:focus {
+  outline: none;
+}
+/* Green Bold Text Inside Warehouses Table */
+
+.warehouses-table tbody td {
+  color: #17603e;
+  font-weight: 700;
+}
+
+/* Warehouse ID */
+.warehouses-table .warehouse-id {
+  color: #17603e;
+  font-weight: 700;
+}
+
+/* Warehouse Name */
+.warehouses-table .warehouse-name {
+  color: #07583e;
+  font-weight: 700;
+}
+
+/* Capacity */
+.warehouses-table .capacity-percent {
+  color: #17603e;
+  font-weight: 700;
+}
+/* Capacity Percentage - Red */
+
+.warehouses-table .capacity-percent {
+  color: #dc3545 !important;
+  font-weight: 700;
+}
+/* Fix Warehouse Name Color */
+.warehouses-table .warehouse-name {
+  color: #17603e !important;
+  font-weight: 700;
+}
+
+/* =====================================
+   WAREHOUSE PAGINATION
+===================================== */
+
+.warehouse-pagination {
+  width: 100%;
+  min-height: 95px;
+  margin-top: 18px;
+  padding: 18px 20px;
+  background: #ffffff;
+  border: 1px solid #dce3de;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.pagination-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #17603e;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.pagination-info select {
+  width: 90px;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #cbd4ce;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #17603e;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pagination-results {
+  margin-right: 12px;
+  color: #526158;
+  font-size: 13px;
+}
+
+.pagination-button,
+.pagination-number {
+  min-width: 42px;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #cbd4ce;
+  border-radius: 22px;
+  background: #ffffff;
+  color: #17603e;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.pagination-number.active {
+  background: #17603e;
+  border-color: #17603e;
+  color: #ffffff;
+}
+
+.pagination-button:hover:not(:disabled),
+.pagination-number:hover:not(.active) {
+  background: #e8f2ec;
+}
+
+.pagination-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .warehouse-pagination {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .pagination-controls {
+    justify-content: flex-start;
+  }
+
+  .pagination-results {
+    width: 100%;
+  }
+}

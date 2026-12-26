@@ -1,0 +1,746 @@
+/* =====================================
+   FULL WIDTH & NO EDGE GAPS RESET
+===================================== */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #f4f7f5;
+}
+
+/* =====================================
+   CREATE WAREHOUSE PAGE
+===================================== */
+
+.create-warehouse-page {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 25px 30px 30px;
+  color: #263b32;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  overflow-x: clip;
+}
+
+.create-warehouse-page * {
+  box-sizing: border-box;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.create-page-header {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  min-height: 165px;
+  margin-bottom: 12px;
+}
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 40px;
+  min-width: 0;
+}
+
+/* Search */
+
+.header-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 650px;
+  height: 50px;
+  padding: 0 15px;
+  border: 1px solid #477967;
+  border-radius: 12px;
+  background: #fff;
+  color: #365b24;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.header-search svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.header-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: #263b32;
+}
+
+/* Page Heading */
+
+.create-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.back-button {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 50%;
+  background: #365b24;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.back-button svg {
+  width: 23px;
+  height: 23px;
+}
+
+.back-button:hover {
+  background: #1b4d3e;
+}
+
+.create-heading h1 {
+  font-size: clamp(28px, 2.5vw, 42px);
+  font-weight: 700;
+  color: #07583e;
+  margin: 0 0 8px;
+}
+
+.create-heading p {
+  color: #4f5e55;
+  font-size: 17px;
+  margin: 0;
+  padding-left: 35px;
+}
+
+/* Warehouse Image */
+
+.header-image-wrapper {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  overflow: hidden;
+}
+
+.warehouse-header-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transform: scale(2.2);
+  transform-origin: center;
+}
+
+/* =====================================
+   FORM CARDS GRID
+===================================== */
+
+.warehouse-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, 315px);
+  gap: 18px;
+  width: 100%;
+  margin-bottom: 14px;
+  align-items: stretch;
+}
+
+/* All Cards */
+
+.warehouse-form-card {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 315px;
+  padding: 16px 20px 20px;
+  background: #fff;
+  border: 1px solid #e0e7e2;
+  border-radius: 13px;
+  box-shadow: 0 3px 6px rgba(30, 60, 40, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+/* =====================================
+   CARD TITLES
+===================================== */
+
+.form-section-title {
+  width: 250px;
+  min-width: 250px;
+  height: 48px;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 15px;
+  margin: 0 0 14px;
+  border-radius: 11px;
+  background: #07583e;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.form-section-title svg {
+  width: 25px;
+  height: 25px;
+  stroke-width: 2;
+  flex-shrink: 0;
+}
+
+/* =====================================
+   FORM FIELDS
+===================================== */
+
+.form-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 28px;
+  width: 100%;
+}
+
+.form-field {
+  min-width: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-field label {
+  color: #202820;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  max-width: 100%;
+  height: 54px;
+  padding: 0 18px;
+  border: 1px solid #477967;
+  border-radius: 13px;
+  outline: none;
+  background: #fff;
+  color: #263b32;
+  font-family: inherit;
+  font-size: 16px;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.form-field input:hover,
+.form-field select:hover {
+  border-color: #07583e;
+  background: #eef7f2;
+}
+
+.form-field input::placeholder {
+  color: #929d96;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  border-color: #07583e;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(7, 88, 62, 0.12);
+}
+
+/* =====================================
+   STORAGE CAPACITY
+===================================== */
+
+.capacity-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 28px;
+  align-items: start;
+  width: 100%;
+  margin-top: 0;
+}
+
+/* Capacity Preview */
+
+.capacity-preview {
+  margin-top: 20px;
+  padding: 14px;
+  background: #f7faf8;
+  border: 1px solid #e5ece7;
+  border-radius: 10px;
+}
+
+.capacity-preview-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  color: #52645a;
+  font-size: 13px;
+}
+
+.capacity-preview-info strong {
+  color: #176b4b;
+  font-weight: 700;
+}
+
+.capacity-preview .capacity-progress {
+  width: 100%;
+  height: 12px;
+  overflow: hidden;
+  background: #e5ece7;
+  border-radius: 20px;
+}
+
+.capacity-preview .capacity-progress-fill {
+  height: 100%;
+  background: #176b4b;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* Add Section Button */
+
+.add-section-button {
+  min-width: 195px;
+  height: 48px;
+  margin: 22px auto 0;
+  padding: 0 20px;
+  border: 1px solid #70b58f;
+  border-radius: 10px;
+  background: #b8e2ca;
+  color: #07583e;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.add-section-button:hover {
+  background: #9ed5b5;
+}
+
+/* =====================================
+   STATUS CARD
+===================================== */
+
+.status-card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex: 1;
+  gap: 9px;
+  width: 100%;
+}
+
+.status-card-hint {
+  margin: 0;
+  color: #202820;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.status-options-card {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 28px;
+  width: 100%;
+}
+
+.status-option-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  height: 54px;
+  padding: 0 18px;
+  border: 1px solid #477967;
+  border-radius: 13px;
+  background: #fff;
+  color: #52665a;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
+}
+
+.status-option-card:hover {
+  border-color: #07583e;
+  background: #eef7f2;
+}
+
+.status-option-card:focus-within {
+  border-color: #07583e;
+  box-shadow: 0 0 0 3px rgba(7, 88, 62, 0.12);
+}
+
+.status-option-card input {
+  width: 19px;
+  height: 19px;
+  margin: 0;
+  accent-color: #07583e;
+  cursor: pointer;
+}
+
+/* =====================================
+   MANAGER DROPDOWN
+===================================== */
+
+.manager-field {
+  position: relative;
+  width: 100%;
+  max-width: 350px;
+}
+
+.manager-select-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.manager-select-wrapper select {
+  width: 100%;
+  height: 54px;
+  padding: 0 45px 0 18px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.manager-select-wrapper svg {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #365b24;
+  pointer-events: none;
+}
+
+/* =====================================
+   STATUS AND FOOTER
+===================================== */
+
+.warehouse-form-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 12px 3px;
+  margin-top: 12px;
+  min-height: 75px;
+}
+
+/* Status Group */
+
+.status-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 280px;
+}
+
+.status-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #52665a;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.status-title svg {
+  color: #8ba89a;
+  width: 23px;
+  height: 23px;
+}
+
+/* Status Options */
+
+.status-options {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: nowrap;
+}
+
+.status-option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #53645a;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.status-option input {
+  width: 19px;
+  height: 19px;
+  margin: 0;
+  accent-color: #397d58;
+  cursor: pointer;
+}
+
+/* =====================================
+   ACTION BUTTONS
+===================================== */
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.form-actions button {
+  min-height: 43px;
+  padding: 0 17px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.form-actions button svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* Reset */
+
+.form-actions .reset-button {
+  background: #dcebe2;
+  color: #285b42;
+  border: 1px solid #9bbba7;
+}
+
+/* Cancel */
+
+.form-actions .cancel-button {
+  background: #65bd8c;
+  color: #174b32;
+  border: 1px solid #65bd8c;
+}
+
+/* Create Warehouse */
+
+.form-actions .create-button {
+  background: #07583e;
+  color: #fff;
+  border: 1px solid #07583e;
+}
+
+.form-actions button:hover:not(:disabled) {
+  filter: brightness(0.95);
+}
+
+.form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =====================================
+   ERROR MESSAGE
+===================================== */
+
+.form-error {
+  margin-top: 12px;
+  color: #d64545;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* =====================================
+   LARGE LAPTOP / 17-INCH SCREENS
+===================================== */
+
+@media (min-width: 1400px) {
+  .create-warehouse-page {
+    padding: 28px 40px 36px;
+  }
+
+  .create-page-header,
+  .warehouse-form-grid,
+  .warehouse-form-footer {
+    max-width: 1680px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .warehouse-form-grid {
+    gap: 24px;
+    grid-template-rows: repeat(2, 330px);
+  }
+
+  .warehouse-form-card {
+    min-height: 330px;
+    padding: 20px 24px 24px;
+  }
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 1100px) {
+  .create-heading h1 {
+    font-size: 30px;
+  }
+
+  .warehouse-form-card {
+    padding: 16px;
+  }
+
+  .header-image-wrapper {
+    height: 180px;
+  }
+
+  .warehouse-header-image {
+    transform: scale(2);
+  }
+}
+
+@media (max-width: 900px) {
+  .create-page-header {
+    grid-template-columns: 1fr 0.8fr;
+  }
+
+  .warehouse-form-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .warehouse-form-card {
+    height: auto;
+    min-height: 280px;
+  }
+
+  .warehouse-form-footer {
+    align-items: flex-end;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 650px) {
+  .create-warehouse-page {
+    padding: 20px 15px;
+  }
+
+  .create-page-header {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .header-left {
+    padding-left: 0;
+  }
+
+  .header-image-wrapper {
+    height: 150px;
+  }
+
+  .warehouse-header-image {
+    width: 100%;
+    height: 100%;
+    transform: scale(1.7);
+  }
+
+  .create-heading h1 {
+    font-size: 25px;
+  }
+
+  .form-fields-grid,
+  .capacity-fields,
+  .status-options-card {
+    grid-template-columns: 1fr;
+  }
+
+  .form-section-title {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .manager-field {
+    max-width: 100%;
+  }
+
+  .status-group {
+    gap: 9px;
+    min-width: 0;
+  }
+
+  .status-options {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .form-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .form-actions button {
+    flex: 1;
+  }
+}
+
+.create-warehouse-page {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  height: auto;
+  margin: 0;
+  padding: 25px 30px 30px;
+  color: #263b32;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.warehouse-form-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+  padding: 12px 3px 25px;
+  margin-top: 12px;
+  min-height: 75px;
+}
